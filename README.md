@@ -142,8 +142,8 @@ src/
     <tr>
       <td width="50%" align="left">
         <h3>1. Clone the repository</h3>
-        <pre><code>git clone https://github.com/Xenonesis/modern-portfolio.git
-cd modern-portfolio</code></pre>
+        <pre><code>git clone https://github.com/Xenonesis/portfolio-example.git
+cd portfolio-example</code></pre>
       </td>
       <td width="50%" align="left">
         <h3>2. Install dependencies</h3>
